@@ -12,7 +12,7 @@
 
 [![Official Website](https://img.shields.io/badge/Official%20Website-Visit%20Now-0078D4?style=for-the-badge)](https://www.silvershadowradio.com)
 [![Facebook](https://img.shields.io/badge/Facebook-Join%20Our%20Community-1877F2?style=for-the-badge)](https://www.facebook.com/share/g/1bwTwhwvPJ/)
-
+[![FAQ](https://img.shields.io/badge/FAQ-Frequently%20Asked%20Questions-0078D4?style=for-the-badge)](./FAQ.md)
 ---
 
 ## Silver Shadow Radio in Action

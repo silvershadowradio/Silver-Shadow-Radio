@@ -1,3 +1,12 @@
+# Silver Shadow Radio · Changelog
+
+## v0.30.29.2 · Maintenance update
+
+- Voice FX and USB Roger open normally from Voice Studio.
+- The microphone, playback and USB Roger labels sit directly above their fields. The USB Auto Roger checkbox uses readable text, and Save is below the settings.
+
+This update keeps the existing radio profiles and receive capabilities. [Official release notes](https://www.silvershadowradio.com/release-v0.30.29.2.php).
+
 # Silver Shadow v0.30.29.1 · Full changelog
 
 ## Installation and radio reports

@@ -1,5 +1,15 @@
 # Silver Shadow Radio · Changelog
 
+## v0.30.29.3
+
+- Live DX Globe visualises real Digital RX observations on an interactive 2D map or 3D globe in Propagation Monitor. It shows day, night and greyline, local-station paths when both endpoints are known, graphic flags, activity statistics and a separate fullscreen window. Live FT4 was confirmed with the IC-7300 at 14.080 MHz. PSK Reporter remains off.
+- Manual connection now comes first. Choose the model and COM port, check the baud rate and connect. Automatic detection, model-specific LAN/WLAN and reconnect remain available.
+- Installation and radio reporting remain optional. Restarting or reconnecting with the same radio configuration does not create a duplicate radio report. Usage sessions and their dashboard remain inactive in production pending privacy and data retention checks.
+- The COM and tuner readouts follow their confirmed values. Connection and spectrum status follow the selected language.
+- The IC-7300 behaved the same on 10, 6 and 4 metres in a hardware comparison with v0.30.29.2. Reception of an identifiable external signal on those bands has yet to be verified.
+
+[Official release notes](https://www.silvershadowradio.com/release-v0.30.29.3.php).
+
 ## v0.30.29.2 · Maintenance update
 
 - Voice FX and USB Roger open normally from Voice Studio.

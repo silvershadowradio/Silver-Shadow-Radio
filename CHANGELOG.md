@@ -1,5 +1,20 @@
 # Silver Shadow Radio · Changelog
 
+## v0.30.30
+
+- **Guided Icom setup.** Follow Dutch or English installation steps for 51 selectable Icom profiles. Choose the exact model and connection, review official manufacturer guidance and confirm live radio responses. The assistant retains the settings for an already known radio.
+- **Native receive audio and PC listening.** Use Audio & Recordings to select the radio input and Windows output. PC volume, mute and Auto Level operate separately from the radio’s AF gain. Open Audio Scope to check the source peak, RMS and clipping.
+- **Icom IC-7610 and advanced controls.** The IC-7610 has separate MAIN/SUB controls, DUAL Watch and dual scope on supported USB paths. Advanced panels display supported live state in the context of each receiver. Selected MAIN/SUB, DUAL Watch, dual scope and receive audio functions were hardware verified via USB in RX. Ethernet and stereo channel assignment to MAIN and SUB remain unverified.
+- **Spectrum and waterfall.** Use Spectrum Focus and the established MK2 / Detailed and Smooth displays. Peak Hold and optional averaging apply to the spectrum display. Original waterfall data remains available.
+- **Voice Studio and Roger Studio.** Use the local audio workspace for microphone processing, audible A/B comparisons and Roger presets. Radio output depends on model support, the correct audio route and a confirmed connection.
+- **Digital RX and Live DX Globe.** Decode supported signals from your selected receive source and follow stations with a known grid locator. Decoder sensitivity depends on the source, signal conditions and an accurate Windows clock.
+- **Record and listen back.** QSO Recorder preserves the original received PCM in RX recording. RX Time Machine, Digital RX and AI RX can share the same receive source. PC mute need not interrupt recording or decoding.
+- **Secure updates.** The built-in updater uses HTTPS to check for a newer, officially signed release. You choose when to install it. Existing licences, Ultimate entitlements and personal settings retain their existing policy.
+
+A selectable profile describes software capabilities. Specific IC-7610 features have been verified over USB, with additional tests replaying recorded CI-V and PCM data. Ethernet, the mapping of USB audio channels to MAIN/SUB and specific new hardware changes require separate evidence. Guided first start has been tested on Windows and with recorded data. Full physical first installation with the IC-7300 remains open.
+
+[Official release notes](https://www.silvershadowradio.com/release-v0.30.30.php).
+
 ## v0.30.29.3
 
 - Live DX Globe visualises real Digital RX observations on an interactive 2D map or 3D globe in Propagation Monitor. It shows day, night and greyline, local-station paths when both endpoints are known, graphic flags, activity statistics and a separate fullscreen window. Live FT4 was confirmed with the IC-7300 at 14.080 MHz. PSK Reporter remains off.

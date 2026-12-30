@@ -1,51 +1,45 @@
 # Silver Shadow Radio
 
-**v0.30.29.3 · Radio control, receive audio and digital decoding for Windows**
+**v0.30.30 · Radio control, receive audio and digital decoding for Windows**
 
-[Download and licensing](https://www.silvershadowradio.com/download-license.html) · [GitHub release](https://github.com/silvershadowradio/Silver-Shadow-Radio/releases/tag/v0.30.29.3) · [Full English changelog](./CHANGELOG.md)
+[Official website and downloads](https://www.silvershadowradio.com) · [GitHub release](https://github.com/silvershadowradio/Silver-Shadow-Radio/releases/tag/v0.30.30) · [English changelog](./CHANGELOG.md)
 
 ![Silver Shadow cockpit with IC-7300 receive data](https://www.silvershadowradio.com/media/releases/0.30.29/01-cockpit.webp)
 
-*The approved gallery shows v0.30.29 example screens. The current public Windows release is v0.30.29.3.*
+*The cockpit image is from the approved v0.30.29 gallery. The current public Windows release is v0.30.30.*
 
-## What changed in v0.30.29.3
+## What changed in v0.30.30
 
-- Live DX Globe visualises real Digital RX observations on an interactive 2D map or 3D globe in Propagation Monitor. It shows day, night and greyline, local-station paths when both endpoints are known, graphic flags, activity statistics and a separate fullscreen window. Live FT4 was confirmed with the IC-7300 at 14.080 MHz. PSK Reporter remains off.
-- Manual connection now comes first. Choose the model and COM port, check the baud rate and connect. Automatic detection, model-specific LAN/WLAN and reconnect remain available.
-- Installation and radio reporting remain optional. Restarting or reconnecting with the same radio configuration does not create a duplicate radio report. Usage sessions and their dashboard remain inactive in production pending privacy and data retention checks.
-- The COM and tuner readouts follow their confirmed values. Connection and spectrum status follow the selected language.
-- The IC-7300 behaved the same on 10, 6 and 4 metres in a hardware comparison with v0.30.29.2. Reception of an identifiable external signal on those bands has yet to be verified.
+- **Guided Icom setup.** The Dutch and English assistant covers 51 selectable Icom profiles. It guides you through connection and manufacturer driver checks, then checks live radio communication, spectrum and receive audio where supported. Known radios keep their existing settings.
+- **IC-7610 receive controls.** Hardware verified via USB in RX for selected MAIN/SUB and DUAL Watch controls, dual spectrum scope and USB receive audio. Ethernet operation and stereo channel assignment to MAIN and SUB remain unverified.
+- **Native RX Audio.** Select the radio input and Windows playback device in Audio & Recordings. PC volume, mute and Auto Level operate independently of the radio's AF gain. Audio Scope shows source peak, RMS and clipping.
+- **Spectrum and waterfall.** Spectrum Focus, Peak Hold, optional spectrum trace averaging, and the MK2 / Detailed and Smooth waterfall styles.
+- **Audio tools.** Voice Studio offers local microphone processing and A/B monitoring. Roger Studio offers local preview and presets. Radio output depends on the radio and the confirmed audio route.
+- **Recording and playback.** QSO Recorder can preserve original received PCM. RX Time Machine, AI RX and Digital RX can share the same receive source.
 
-## Highlights
+![The new guided Icom setup checks the USB driver](https://www.silvershadowradio.com/media/releases/0.30.30/icom-assistant-driver.png)
 
-- **58 selectable profiles:** 51 Icom and 7 Xiegu.
-- **Digital RX:** FT8, FT4, CW, Multi-CW, RTTY 45.45, BPSK31 and BPSK63, with RAW and READABLE views for supported messages.
-- **Propagation Monitor:** space-weather observations and conditional HF planning on a 24-hour timeline.
-- **Spectrum and waterfall:** independent MK2 / Detailed and Smooth styles for the cockpit and external scope. AUTO FLOOR adjusts the noise reference separately.
-- **Station tools:** central Appearance settings, model-aware meters, Smart Scan, Voice Studio, QSO Recorder and selected external app integrations.
+## Digital reception and propagation
 
-![MK2 Detailed spectrum and waterfall](https://www.silvershadowradio.com/media/releases/0.30.29/02-spectrum-mk2-detailed.webp)
+Digital RX supports FT8, FT4, CW, Multi-CW, RTTY 45.45, BPSK31 and BPSK63. RAW and READABLE views are available for supported messages. Live DX Globe plots reception with usable location data on a 2D map or 3D globe. Propagation Monitor provides space-weather observations and HF planning.
 
-[See Smooth spectrum, Digital RX, Propagation Monitor and more in the approved gallery](https://www.silvershadowradio.com/#showcase)
+## Radio compatibility
 
-## Compatibility
-
-Available commands, audio, meters and scope depend on the radio, firmware and connection. IC-705 native WLAN is experimental and receive-only. Other direct native RX profiles are IC-9700, G7250, X6100 and X6200. The original IC-7300 has a separate USB-to-TLS receive bridge. IC-7110 appears in the research reference catalog and is unavailable for selection. [Model compatibility and limitations](https://www.silvershadowradio.com/radio-compatibility-v0.30.29.3.php)
+Silver Shadow has **58 selectable radio profiles: 51 Icom and 7 Xiegu**. Commands, meters, audio and spectrum support vary by model, firmware and connection. The IC-705 native WLAN profile is experimental and receive-only. The IC-7110 is a research profile and is unavailable for selection. See the [complete v0.30.30 model list and limitations](https://www.silvershadowradio.com/radio-compatibility-v0.30.30.php).
 
 ## Install or update
 
-1. Use **Windows 10 or 11 x64** with **.NET Framework 4.8**. Get the [official portable download](https://www.silvershadowradio.com/download-license.html).
-2. Extract the entire ZIP into one writable folder. Keep the executable, updater and supplied DLLs together, then open **SilverShadow.exe**.
-3. Start the **free 7-day trial** or activate your existing license. Internet access and the correct Windows time are required to start or resume the trial. A paid license is **€24.95 per Windows computer**.
+1. Use Windows 10 or 11 x64 with .NET Framework 4.8. Get the [official portable ZIP](https://www.silvershadowradio.com/download-license.html).
+2. Extract the complete ZIP to a writable folder and run **SilverShadow.exe**.
+3. Start the **free 7-day trial** or activate an existing license. The paid license costs **€24.95 once per Windows computer**.
 
-Use **UPDATE** to upgrade an existing v0.30.29.2 installation. Existing paid users on v0.30.17 can use **UPDATE** to install v0.30.17.1, then accept the offer for v0.30.29.3 after restart. The updater verifies the signed offer and package SHA-256. Keep Windows security protections enabled.
+For an existing installation, use **UPDATE** when the application offers the new release. The built-in updater verifies the official signed offer and package integrity over HTTPS. Paid installations on v0.30.17 use the v0.30.17.1 bridge first.
 
 ## Documentation and community
 
-- [Official website](https://www.silvershadowradio.com/)
-- [Official release notes](https://www.silvershadowradio.com/release-v0.30.29.3.php)
-- [Quick Start NL/EN](https://www.silvershadowradio.com/docs/releases/0.30.29.3/Quick-Start-NL-EN.html)
-- [English manual](https://www.silvershadowradio.com/docs/releases/0.30.29.3/Manual-EN.html) · [Nederlandse handleiding](https://www.silvershadowradio.com/docs/releases/0.30.29.3/Handleiding-NL.html)
+- [Official release notes](https://www.silvershadowradio.com/release-v0.30.30.php)
+- [Quick Start NL/EN](https://www.silvershadowradio.com/docs/releases/0.30.30/Quick-Start-NL-EN.html)
+- [English manual](https://www.silvershadowradio.com/docs/releases/0.30.30/Manual-EN.html) · [Nederlandse handleiding](https://www.silvershadowradio.com/docs/releases/0.30.30/Handleiding-NL.html)
 - [FAQ](./FAQ.md) · [Discussions](https://github.com/silvershadowradio/Silver-Shadow-Radio/discussions) · [Issues](https://github.com/silvershadowradio/Silver-Shadow-Radio/issues)
 
-Silver Shadow Radio is proprietary commercial software, developed independently by Patrick in Groningen, the Netherlands. This repository hosts public documentation, release news and community support. Silver Shadow Radio is not affiliated with or endorsed by Icom Inc.
+Silver Shadow Radio is proprietary commercial software. This repository hosts public documentation, release news and community support. Silver Shadow Radio is independently developed and has no affiliation with Icom Inc.
